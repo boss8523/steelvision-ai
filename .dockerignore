@@ -1,0 +1,7 @@
+*
+!requirements.txt
+!app.py
+!web
+!web/**
+!models
+!models/**

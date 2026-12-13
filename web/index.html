@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1421">
+<title>SteelVision AI — Steel Surface Inspection</title>
+<link rel="stylesheet" href="/assets/style.css">
+<script src="/assets/main.js" defer></script>
+</head>
+<body>
+<header><div class="shell mast">
+<a class="brand" href="/"><span class="mark" aria-hidden="true">▧</span>SteelVision <strong>AI</strong></a>
+<nav aria-label="Sections"><a href="#inspect">Inspection</a><a href="#benchmark">Benchmark</a></nav>
+<span id="online" class="status">Checking models</span>
+</div></header>
+<main class="shell">
+<section class="hero" id="inspect">
+<div class="tag"><span></span> STEEL SURFACE INSPECTION</div>
+<h1>Inspect a steel<br>surface.</h1>
+<p>Compare four trained networks on your own steel surface photo or a labeled image from the NEU-DET test set.</p>
+</section>
+<section class="workspace" aria-label="Inspection workspace">
+<form id="form" class="panel">
+<h2>Image input</h2>
+<label id="drop" class="drop">
+<input id="file" type="file" accept=".jpg,.jpeg,.png,.bmp,image/jpeg,image/png,image/bmp">
+<span id="placeholder"><span class="upload-icon" aria-hidden="true">⇧</span><strong>Drop a surface image here</strong><span>or browse files</span><small>JPEG, PNG or BMP · 10 MB max</small></span>
+<img id="preview" alt="Selected steel surface image" hidden>
+</label>
+<p id="filename" class="filename" hidden></p>
+<p id="truth" class="truth" hidden></p>
+<button id="sample" class="secondary" type="button">Load random test image</button>
+<label class="field" for="model">Inference model</label>
+<select id="model"><option value="all">Compare all four models</option></select>
+<button id="run" type="submit" disabled>Run inspection</button>
+</form>
+<section class="panel output" aria-labelledby="outheading">
+<h2 id="outheading">Inspection results</h2>
+<p id="message" role="status">Add a surface image to see predictions, confidence and inference time.</p>
+<div id="results"></div>
+</section>
+</section>
+<section id="benchmark" class="bench">
+<h2>Held-out benchmark</h2>
+<p>Each model was evaluated on the same 180 held-out images. Accuracy measures the fraction classified correctly. Precision measures how often a predicted class is correct, recall measures how often the model finds a class, and F1 balances precision and recall. Macro averages give each of the six classes equal weight.</p>
+<div id="metrics" class="metrics"></div>
+</section>
+<section class="about" id="about">
+<h2>About SteelVision AI</h2>
+<p>SteelVision AI compares ResNet-18, two runs of a custom CNN, and a lightweight CNN on six surface defects: crazing, inclusion, patches, pitted surface, rolled-in scale, and scratches. The random-image demo samples the held-out test split and displays its dataset label alongside the live model predictions.</p>
+</section>
+</main>
+<footer class="shell"><span>SteelVision AI</span><span>Website owner <strong>Saood Abdulaziz Ali Almarzooqi</strong></span></footer>
+</body>
+</html>

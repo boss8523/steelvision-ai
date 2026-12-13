@@ -1,0 +1,73 @@
+{
+  "size": [
+    200,
+    200,
+    3
+  ],
+  "labels": [
+    "crazing",
+    "inclusion",
+    "patches",
+    "pitted_surface",
+    "rolled-in_scale",
+    "scratches"
+  ],
+  "verification": {
+    "samples": 180,
+    "max_absolute_error": 1.1324882507324219e-06
+  },
+  "benchmark": {
+    "count": 180,
+    "matrix": [
+      [
+        30,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        29,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        30,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        27,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        30,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        30
+      ]
+    ],
+    "accuracy": 0.9777777777777777
+  }
+}
